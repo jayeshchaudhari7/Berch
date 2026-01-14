@@ -1,0 +1,592 @@
+@font-face {
+    font-family: "font-1";
+    src: url(fonts/l\ \(1\));
+}
+
+@font-face {
+    font-family: "font-2";
+    src: url(fonts/l\ \(2\));
+}
+
+@font-face {
+    font-family: "font-3";
+    src: url(fonts/l\ \(3\));
+}
+
+@font-face {
+    font-family: "font-4";
+    src: url(fonts/l\ \(4\));
+}
+
+@font-face {
+    font-family: "font-5";
+    src: url(fonts/l\ \(5\));
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background: #fff;
+}
+
+.underline {
+    font-size: 1rem;
+    font-family: "font-1";
+    color: #c99700;
+    text-transform: uppercase;
+    text-decoration: underline;
+}
+.normal {
+    font-size: 1rem;
+    font-family: "font-1";
+    color: #c99700;
+    text-transform: uppercase;
+}
+.black {
+    font-size: 1rem;
+    font-family: "font-1";
+    color: #000000;
+    text-transform: uppercase;
+}
+
+.page1 {
+    width: 100%;
+    height: 90vh;
+    position: relative;
+    overflow: hidden;
+}
+
+nav {
+    padding-top: 1rem;
+    padding-left: 3%;
+    padding-right: 3%;
+    display: flex;
+    justify-content: space-between;
+    color: #93908db0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;   
+    font-family: "font-2";
+}
+
+.overlay {
+    z-index: 3;
+    background-color: #00000060;
+    pointer-events: none;
+    position: absolute;
+    inset: 0%;
+}
+
+.left {
+    display: flex;
+    justify-content: space-between;
+}
+
+.left img {
+    width: 80%;
+    fill: #93908db0;
+}
+
+.center {
+    display: flex;
+    justify-content: space-between;
+}
+
+.right {
+    grid-column-gap: 8vw;
+    grid-row-gap: 7vw;
+    justify-content: space-between;
+    display: flex;
+}
+
+.hero-content {
+    position: absolute;
+    top: 35%;
+    z-index: 9;
+    color: #fff;
+    padding: 0% 3%;
+}
+
+.hero-content h1 {
+    font-size: 75px;
+    font-weight: 500;
+    line-height: 1.1;
+    letter-spacing: -1px;
+    font-family: "font-2";
+}
+
+.swiper {
+    width: 100%;
+    height: 100%;
+    top: 0%;
+    position: relative;
+}
+
+.swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.page2 {
+    width: 100%;
+    min-height: 100vh;
+    background: #fff;
+    z-index: 5;
+}
+
+.middle-inner {
+    padding: 0 3%;
+}
+
+.intro p {
+    font-family: "font-2";
+    font-size: 50px;
+    line-height: 1.1;
+    letter-spacing: -1px;
+}
+
+.over-berch {
+    display: flex;
+    justify-content: space-between;
+    padding: 6% 0;
+}
+
+.over-berch h2 {
+    font-size: 1rem;
+    color: #111;
+    font-family: "font-1";
+    color: #c99700;
+}
+
+.intro_wrap {
+    padding: 5% 0;
+    font-family: "font-2";
+    color: #222;
+}
+
+.intro_text,
+.intro_number {
+    overflow: hidden;
+}
+
+.intro_grid {
+    display: grid;
+    grid-template-columns: 1fr 1px 1fr;
+    min-height: 220px;
+}
+
+.divider-horizontal {
+    width: 100%;
+    height: 1px;
+    background: #999;
+}
+
+.divider-horizontal.spacing {
+    margin: 20px 0;
+}
+
+.divider-vertical {
+    background: #999;
+}
+
+.intro_child {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+.intro_child p {
+    font-size: 15px;
+}
+
+.intro_child h1 {
+    font-size: 72px;
+    font-weight: 500;
+}
+
+.intro_child-divider-diagonal {
+    position: relative;
+}
+
+.intro_child-divider-diagonal svg {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+}
+
+.page3 {
+    width: 100%;
+    height: 70vh;
+}
+
+.table-img {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.table-img img {
+    width: 100%;
+    height: 150%;
+    object-fit: cover;
+
+}
+
+.page4 {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #fff;
+}
+
+.projects-header {
+    padding: 0% 3%;
+}
+
+.projects-showmore {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 6%;
+}
+
+.projects-showmore h2 {
+    font-size: 1rem;
+    color: #111;
+    font-family: "font-1";
+    color: #c99700;
+}
+
+.projects-container {
+    display: flex;
+    flex-direction: column;
+    padding: 3%;
+}
+
+.project {
+    width: 100%;
+    padding: 1.5% 0%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #aaa;
+}
+
+.project:hover .project-img {
+    opacity: 1;
+}
+
+.project h3 {
+    font-family: "font-2";
+    font-weight: 500;
+    font-size: 30px;
+}
+
+.project p {
+    font-size: 14px;
+    font-family: "font-2";
+}
+
+.project i {
+    font-size: 50px;
+    font-weight: 500;
+}
+
+.project-left {
+    width: 50%;
+    margin-right: 4%;
+}
+
+.project-meta-item {
+    overflow: hidden;
+}
+
+.project-title {
+    overflow: hidden;
+}
+
+.project-right {
+    width: 50%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.project-img {
+    width: 40%;
+    position: absolute;
+    left: 40%;
+    opacity: 0;
+    transition: all ease 0.5s;
+}
+
+.project-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.p-2 {
+    display: flex;
+    flex-direction: column;
+}
+
+.page5 {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #fff;
+}
+
+.page5-title {
+    overflow: hidden;
+}
+
+.page5-text {
+    overflow: hidden;
+}
+
+.page-5-container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    padding: 0% 3%;
+    gap: 3%;
+}
+
+.page-5-container-left {
+    width: 50%;
+    margin: 3% 0%;
+    overflow: hidden;
+    position: relative;
+}
+
+.page-5-container-left img {
+    top: -3%;
+    width: 100%;
+    height: 150%;
+    object-fit: cover;
+    position: absolute;
+}
+
+.page-5-container-right {
+    width: 50%;
+    margin-left: 3%;
+    margin: 3% 0%;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.page-5-container-right h1 {
+    font-family: 'font-2';
+    letter-spacing: 0.1vw;
+}
+
+.page-5-container-right p {
+    color: #aaa;
+    font-family: 'font-2';
+    font-size: 16px;
+    line-height: 2vw;
+}
+
+.page-5-container-right-child {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.page-5-container-right-child h3 {
+    font-size: 14px;
+    font-family: "font-2";
+    color: #c99700;
+    text-decoration: underline;
+    text-transform: uppercase;
+}
+
+.page-5-right-child-img {
+    width: 30%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.page-5-right-child-img img {
+    width: 100%;
+    height: 150%;
+    object-fit: cover;
+}
+
+
+
+
+
+
+
+.page6 {
+    width: 100%;
+    min-height: 100vh;
+}
+
+.page-6-container {
+    padding: 3%;
+}
+
+
+.news-showmore {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 6%;
+}
+
+.news-date {
+    overflow: hidden;
+}
+
+.news-title {
+    overflow: hidden;
+}
+
+.news-link {
+    overflow: hidden;
+}
+
+.news {
+    margin: 4vw 0;
+}
+
+.news-child {
+    display: flex;
+    gap: 8vw;
+    padding: 2vw 0;
+    align-items: center;
+}
+
+.news-text {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    gap: 4vw;
+}
+
+.news-text h3 {
+    font-family: "font-2";
+    font-size: 14px;
+    color: #c99700;
+    padding: 0;
+    text-transform: uppercase;
+}
+
+.news-text h1 {
+    font-family: "font-2";
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.news-img {
+    width: 30%;
+    height: 220px;
+    overflow: hidden;
+    position: relative;
+}
+
+.news-img img {
+    width: 100%;
+    height: 130%;
+    object-fit: cover;
+    position: absolute;
+    top: -30%;
+}
+
+.page7 {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #fff;
+}
+
+.footer {
+    position: relative;
+    width: 100%;
+}
+
+.footer-img {
+    position: relative;
+    width: 100%;
+    height: 95vh;
+    overflow: hidden;
+}
+
+.footer-overlay-1 {
+    position: absolute;
+    inset: 0;
+    background-color: #000000;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.footer-overlay-2 {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 1;
+    pointer-events: none;
+}
+
+.footer-img img {
+    width: 100%;
+    height: 150%;
+    object-fit: cover;
+    position: absolute;
+    top: -10%;
+}
+
+.footer-overtext {
+    position: absolute;
+    top: 40%;
+    color: #fff;
+    font-size: 75px;
+    font-weight: 500;
+    line-height: 1.1;
+    letter-spacing: -1px;
+    font-family: "font-2";
+    z-index: 5;
+    text-align: center;
+    padding: 1vw 3vw;
+}
+
+.footer-part2 {
+    position: relative;
+    z-index: 6;
+    padding: 3vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3vw;
+}
+
+.footer-part2 {
+    font-family: "font-2";
+    font-size: 14px;
+    font-weight: 100;
+}
